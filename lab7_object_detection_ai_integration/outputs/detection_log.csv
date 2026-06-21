@@ -1,0 +1,4 @@
+detection_id,image_id,timestamp,source_type,model_name,model_version,threshold_used,class_name,confidence,bbox_x1,bbox_y1,bbox_x2,bbox_y2,inference_time_ms,annotated_image_path
+det_32a489656d,img_551c969269,2026-06-15T09:16:36,demo_script,fallback_contour_detector,fallback_v1,0.25,visual_object,0.9376,69,109,212,332,22.12,data/annotated_images/img_551c969269_detected.jpg
+det_fec4a94456,img_551c969269,2026-06-15T09:16:36,demo_script,fallback_contour_detector,fallback_v1,0.25,visual_object,0.4604,340,140,481,281,22.12,data/annotated_images/img_551c969269_detected.jpg
+det_30de98dbb2,img_da485d7144,2026-06-20T09:21:13,demo_script,yolov8n.pt,lab7_yolo_nano_v1,0.25,frisbee,0.3897,340,140,480,281,260.57,data\annotated_images\img_da485d7144_detected.jpg
